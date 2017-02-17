@@ -16,7 +16,7 @@ If you browse to `Appearance > Widgets` and drag the "UCF Events Widget" into yo
 
 \* The JSON feed for a calendar can be found by clicking on the JSON feed button in the bottom right of each calendar page.
 
-[[images/events-widget-image.png]]
+[[images/events-widget-feed.png]]
 
 \*\* You can see the available layouts for listing events on the [Included Layouts](https://github.com/UCF/UCF-Events-Plugin/wiki/Included-Layouts) page. You can also create [Custom Layouts](https://github.com/UCF/UCF-Events-Plugin/wiki/Custom-Layouts) if the included layouts don't work for you.
 
