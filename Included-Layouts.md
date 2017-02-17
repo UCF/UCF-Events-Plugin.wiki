@@ -4,5 +4,10 @@ The UCF-Events-Plugin currently comes with one standard layout, the **Classic La
 
 The **Classic Layout** is based on the events feed that was featured on the [UCF Homepage](https://www.ucf.edu) for a number of years. The look of the events feed has been updated recently, hence the name "classic".
 
-| [[images/events-plugin-shortcode.png]]|[[images/events-plugin-widget.png]]|
-| Events in the body copy of the twenty-fifteen theme. | Events in the widget area of the twenty-fifteen theme. |
+**_Events in the body copy of the twenty-fifteen theme._**
+
+[[images/events-plugin-shortcode.png]]
+
+**_Events in the widget area of the twenty-fifteen theme._**
+
+[[images/events-plugin-widget.png]]
