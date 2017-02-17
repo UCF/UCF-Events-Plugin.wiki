@@ -18,7 +18,7 @@ All of the attributes available have defaults that will be used if they're not o
 | -------- | ------------- | --------- |
 | title | The title that is displayed above the event list | Events |
 | feed_url | The JSON feed of the events you want to display* | http://events.ucf.edu/upcoming/feed.json |
-| layout | The available layouts for displaying events** | Classic Layout |
+| layout | The layout to use for displaying the events list. Must provide the layout slug** | classic-layout |
 | limit | The number of events to display | 3 |
 | offset | The number of events to skip in the feed. For example, set to 1 to skip the first event. | 0 |
 
