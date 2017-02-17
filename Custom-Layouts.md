@@ -20,7 +20,7 @@ This hook is responsible for the markup immediately before the title. It is reco
 
 ### Example
 
-```
+```php
 if ( !function_exists( 'ucf_events_display_classic_before' ) ) {
 	function ucf_events_display_classic_before( $items, $title, $display_type ) {
 		ob_start();
@@ -45,7 +45,7 @@ This hook is responsible for displaying the title. Logic for displaying the titl
 
 ### Example
 
-```
+```php
 if ( !function_exists( 'ucf_events_display_classic_title' ) ) {
 	function ucf_events_display_classic_title( $items, $title, $display_type ) {
 		$formatted_title = $title;
@@ -77,7 +77,7 @@ This function is responsible for displaying the event items themselves. This is 
 
 ### Example
 
-```
+```php
 if ( !function_exists( 'ucf_events_display_classic' ) ) {
 	function ucf_events_display_classic( $items, $title ) {
 		if ( ! is_array( $items ) ) { $items = array( $items ); }
@@ -141,7 +141,7 @@ This hook is responsible for displaying any markup after the news stories. Use t
 
 ### Example
 
-```
+```php
 if ( !function_exists( 'ucf_events_display_classic_after' ) ) {
 	function ucf_events_display_classic_after( $items, $title ) {
 		ob_start();
@@ -164,7 +164,7 @@ This hook is responsible for adding the layout to the array of registered layout
 
 ### Example
 
-```
+```php
 if ( ! function_exists( 'add_classic_layout' ) ) {
 	function add_classic_layout( $layouts ) {
 		$layouts['classic'] = 'Classic Layout';
