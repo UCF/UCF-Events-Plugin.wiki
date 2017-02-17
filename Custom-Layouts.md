@@ -7,7 +7,7 @@ There are a number of hooks available for creating a custom layouts of news stor
 
 Each hook is dynamically called depending on the _slug_ of the layout. So the 'classic' layout hooks would all start with `ucf_events_display_classic`. 
 
-## Special Note on Variables
+## Special Note on `$items` Variable
 _It was brought to our attention in issue [#2](https://github.com/UCF/UCF-Events-Plugin/issues/2) that when a feed only contains 1 event, the display of the events would break. We were able to track down a strange behavior in WordPress's `do_action` function where the 2nd variable is dereferenced if it is an array containing only 1 index. To avoid this problem, all the examples below add an additional step where the variable `$items` is cast back into an array if it is not an array. This step is not really necessary if the $items variable is never used._
 
 ## `ucf_events_display_layoutslug_before`
